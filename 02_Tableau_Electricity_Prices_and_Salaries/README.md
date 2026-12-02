@@ -66,6 +66,34 @@ At the EU-27 level, the rise from 3.41% to 3.80% shows that affordability hasn't
 
 A natural follow-up would be comparing the affordability ratio to general inflation, to see whether the share spent on electricity worsened faster than the cost of living overall, or moved at roughly the same pace.
 
+## KPI calculations (done outside Tableau)
+
+The KPI tiles on the dashboard are static text. Their values were calculated as follows:
+
+**1. EU-27 average electricity price, 2023**
+Eurostat publishes prices per semester (nrg_pc_204, band DC, all taxes included, EUR).
+The annual value is the average of both semesters:
+(0.2887 + 0.2847) / 2 = **0.287 €/kWh**
+
+**2. Least affordable country, 2023**
+Affordability Ratio calculated for all 27 countries in 2023, sorted from highest to lowest:
+**Latvia – 8.14%** of net annual income
+
+**3. Most affordable country, 2023**
+Same ranking, lowest value:
+**Luxembourg – 1.55%** of net annual income
+
+**4. EU-27 change in affordability since 2019**
+- EU-27 ratio 2019: 3.41%
+- EU-27 ratio 2023: 3.80%
+- Absolute change: 3.80 − 3.41 = **+0.39 percentage points**
+- Relative change: 0.39 / 3.41 = **+11.4%**
+
+2019 is used as the baseline because it is the last full year before the 2020–2022 price shocks.
+
+**Formula used for all ratios:**
+Affordability Ratio = ((average electricity price × 3,750 kWh) / net annual income) × 100
+
 ## Limitations
 
 - The three KPI tiles for least affordable, most affordable, and EU-27 change since 2019 are **static text**, calculated and typed in at build time — they do not update if the underlying data is refreshed.
