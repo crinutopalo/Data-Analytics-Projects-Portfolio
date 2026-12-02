@@ -3,7 +3,7 @@
 An interactive look at electricity affordability across the countries of the European Union, from 2007 until 2023, and how it shifted since 2022. 
 
 
-**Live dashboard:** https://public.tableau.com/views/EUElectricityAffordability20072023/Dashboard1
+**Live dashboard:** [https://public.tableau.com/views/EUElectricityAffordability20072023/Dashboard1](https://public.tableau.com/app/profile/crinu.topalo6593/viz/EUElectricityAffordability2007-2023/Dashboard1)
 
 ![Dashboard](images/dashboard.jpg)
 
